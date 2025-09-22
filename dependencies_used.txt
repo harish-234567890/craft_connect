@@ -1,0 +1,9 @@
+tail wind css from tailwindcss.com
+getstarted-> docs-> use vite-> run comands and follow othe rsteps
+
+
+npm install framer-motion
+npm install lucide-react
+npm install react-icons
+npm install @headlessui/react
+npm run dev
